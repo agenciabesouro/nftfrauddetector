@@ -1,4 +1,3 @@
-<!-- fallback_nftfrauddetector_20261220164629_49594 -->
 
 # nftfrauddetector
 
